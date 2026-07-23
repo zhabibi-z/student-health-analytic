@@ -1,6 +1,6 @@
 # Data Ingestion
 
-This document explains how to run the data ingestion script to generate and load random student health data into the database.
+This document explains how to run the data ingestion script to load the student-health data into the database.
 
 ## Prerequisites
 
@@ -10,14 +10,14 @@ This document explains how to run the data ingestion script to generate and load
 ## Running the Script
 
 1. Ensure the database is running and schema is applied.
-2. Run the script: `python scripts/load_batches.py`
+2. Run the script: `python scripts/load_students.py`
 
 ## Verification
 
-After running, check in DBeaver: `SELECT COUNT(*) FROM student_health;` should show 1000 rows.
+After running, check in DBeaver: `SELECT COUNT(*) FROM students;` should show 1000 rows.
 
 ## Notes
 
-- The script generates 1000 random records for student health data.
+- The script loads student-health records from data/student_health_data.csv into the students table.
 - Connects to localhost postgres database with user postgres, password postgres.
 - Adjust connection details if needed.
